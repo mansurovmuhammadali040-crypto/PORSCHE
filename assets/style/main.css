@@ -19,6 +19,10 @@ ul {
     list-style: none;
 }
 
+.img {
+     user-select: none;
+}
+
 .container {
     width: 100%;
     max-width: 1140px;
@@ -179,10 +183,16 @@ input[type='checkbox'] {
     padding-bottom: 120px;
 }
 
+
+
 .about__content h2 {
     font-weight: 700;
     font-size: 40px;
     color: #eb3a13;
+}
+
+.about__content img{
+    max-width: 100%;
 }
 
 .about__content p {
